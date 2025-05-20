@@ -1,9 +1,11 @@
-
+# Testing the auto trigger
 # Sysfoo Application
 
 A Devops Learning App 
 
 ## About the Application
+
+## Testing branch protection rules
 
 The Sysfoo application is designed as a learning tool to demonstrate various aspects of web development using Spring Boot and other associated technologies. It provides real-time system information, database connectivity status, and a basic to-do list functionality to illustrate interaction with a database.
 
